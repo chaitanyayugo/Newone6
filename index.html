@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaitanya Srivastava | ERP Systems & Business Intelligence Manager</title>
+  <meta name="description" content="Elite portfolio website for Chaitanya Srivastava — ERP Systems & Business Intelligence Manager, Data Analyst, and Automation Engineer." />
+  <style>
+    :root {
+      --bg: #070A0F;
+      --bg-2: #0B111A;
+      --card: rgba(255,255,255,0.06);
+      --card-2: rgba(255,255,255,0.09);
+      --line: rgba(255,255,255,0.12);
+      --text: #F5F7FA;
+      --muted: rgba(245,247,250,0.72);
+      --soft: rgba(245,247,250,0.12);
+      --accent: #D7B46A;
+      --accent-2: #A88A45;
+      --accent-3: #8DE1FF;
+      --shadow: 0 24px 80px rgba(0,0,0,0.45);
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --container: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(215,180,106,0.12), transparent 28%),
+        radial-gradient(circle at top right, rgba(141,225,255,0.10), transparent 24%),
+        linear-gradient(180deg, #05070B 0%, #070A0F 45%, #090D14 100%);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .wrap {
+      width: min(var(--container), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(18px);
+      background: rgba(5,7,11,0.58);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 74px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand strong {
+      font-size: 0.98rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .navlinks {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .navlinks a {
+      color: var(--muted);
+      font-size: 0.93rem;
+      padding: 10px 12px;
+      border-radius: 999px;
+      transition: 0.25s ease;
+    }
+    .navlinks a:hover {
+      color: var(--text);
+      background: rgba(255,255,255,0.06);
+    }
+
+    .hero {
+      padding: 52px 0 30px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(215,180,106,0.10), transparent 36%, rgba(141,225,255,0.08));
+      pointer-events: none;
+    }
+
+    .hero-main {
+      padding: 34px;
+      min-height: 100%;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1px solid rgba(215,180,106,0.30);
+      border-radius: 999px;
+      background: rgba(215,180,106,0.08);
+      color: #f1ddac;
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(215,180,106,0.12);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 4.9rem);
+      line-height: 0.96;
+      letter-spacing: -0.04em;
+    }
+
+    .title-line {
+      display: block;
+      background: linear-gradient(90deg, #fff 0%, #f0d7a0 35%, #8de1ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p.lead {
+      margin: 20px 0 0;
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      transition: 0.28s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+      color: #121212;
+      box-shadow: 0 14px 30px rgba(215,180,106,0.20);
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: var(--text);
+      border-color: rgba(255,255,255,0.12);
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.07); transform: translateY(-2px); }
+
+    .hero-side {
+      display: grid;
+      gap: 18px;
+    }
+
+    .profile-card {
+      padding: 28px;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .profile-top {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 26px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,0.28), transparent 35%),
+        linear-gradient(135deg, rgba(215,180,106,0.92), rgba(141,225,255,0.62));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 18px 40px rgba(0,0,0,0.28);
+      display: grid;
+      place-items: center;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #111;
+      letter-spacing: -0.06em;
+    }
+
+    .profile-meta h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    .profile-meta p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .contact-item strong { color: var(--text); font-weight: 600; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 20px 0 0;
+    }
+
+    .stat {
+      padding: 18px 16px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+    }
+
+    .stat b {
+      display: block;
+      font-size: 1.55rem;
+      color: #fff;
+      line-height: 1.1;
+    }
+    .stat span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    section.section {
+      padding: 18px 0 0;
+    }
+
+    .section-card {
+      padding: 28px;
+      margin-top: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.065), rgba(255,255,255,0.035));
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.6rem;
+      letter-spacing: -0.03em;
+    }
+
+    .section-card .sub {
+      color: var(--muted);
+      margin: 0 0 22px;
+      max-width: 75ch;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .experience-item,
+    .project-item,
+    .edu-item {
+      padding: 20px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.045);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .item-head h4 {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .muted { color: var(--muted); }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 0;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #f2f4f7;
+      font-size: 0.88rem;
+    }
+
+    .code-tag {
+      color: #f4dca6;
+      font-weight: 700;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .company {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    ul.clean {
+      padding-left: 18px;
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    ul.clean li + li { margin-top: 8px; }
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .skill-box {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.045);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .skill-box strong {
+      display: block;
+      margin-bottom: 10px;
+      color: #fff;
+      font-size: 0.98rem;
+    }
+
+    .footer {
+      padding: 24px 0 40px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .grid-2,
+      .skill-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 0;
+      }
+      .navlinks { justify-content: flex-start; }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding-top: 30px; }
+      .hero-main, .profile-card, .section-card { padding: 20px; }
+      h1 { font-size: 2.5rem; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .item-head { flex-direction: column; }
+      .contact-item { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <div class="brand">
+        <strong>Chaitanya Srivastava</strong>
+        <span>ERP Systems • BI • Automation</span>
+      </div>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <article class="panel hero-main reveal">
+          <div class="eyebrow"><span class="dot"></span> Elite operational systems, built end to end</div>
+          <h1>
+            <span class="title-line">ERP Systems</span>
+            <span class="title-line">Business Intelligence</span>
+            <span class="title-line">Automation Engineer</span>
+          </h1>
+          <p class="lead">
+            I design and run practical systems that connect ERP, reporting, automations, and business operations into one reliable workflow.
+            My work spans Odoo SaaS, Python, dashboards, APIs, and decision-support systems used daily by teams on the ground.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:chaitanyayugo@gmail.com">Email Me</a>
+            <a class="btn btn-secondary" href="https://github.com/chaitanyayugo" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/srivastava-chaitanya" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+
+          <div class="stats" aria-label="Key metrics">
+            <div class="stat"><b>7</b><span>Odoo SaaS modules</span></div>
+            <div class="stat"><b>2,500</b><span>products managed</span></div>
+            <div class="stat"><b>952</b><span>lines Python app</span></div>
+            <div class="stat"><b>15</b><span>daily users</span></div>
+          </div>
+        </article>
+
+        <aside class="panel profile-card reveal">
+          <div class="profile-top">
+            <div class="avatar">CS</div>
+            <div class="profile-meta">
+              <h2>Chaitanya Srivastava</h2>
+              <p>Operations Manager • MCA • India</p>
+            </div>
+          </div>
+
+          <div class="contact-list" id="contact">
+            <div class="contact-item"><strong>Phone</strong><span>8808168755</span></div>
+            <div class="contact-item"><strong>Email</strong><span>chaitanyayugo@gmail.com</span></div>
+            <div class="contact-item"><strong>Portfolio</strong><span>github.com/chaitanyayugo</span></div>
+            <div class="contact-item"><strong>Focus</strong><span>ERP • Analytics • Automation</span></div>
+          </div>
+
+          <div class="chip-row">
+            <span class="chip">Odoo SaaS</span>
+            <span class="chip">Python</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">SQL</span>
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">Alpine.js</span>
+            <span class="chip">Tailwind CSS</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap section-card reveal">
+        <h3>About</h3>
+        <p class="sub">
+          Operations and data professional with hands-on experience building and running ERP ecosystems, production automation pipelines,
+          and live BI dashboards across commercial environments. I focus on systems that reduce manual effort, improve visibility,
+          and stay dependable in day-to-day operations.
+        </p>
+        <div class="grid-2">
+          <div class="experience-item">
+            <h4>What I do best</h4>
+            <ul class="clean">
+              <li>ERP ownership across multi-module business operations</li>
+              <li>Automation systems using Python, APIs, and scheduled workflows</li>
+              <li>Dashboarding and reporting for leadership and operations teams</li>
+              <li>Inventory, pricing, and quotation logic for real retail workflows</li>
+            </ul>
+          </div>
+          <div class="experience-item">
+            <h4>Working style</h4>
+            <ul class="clean">
+              <li>Strong on structure, documentation, and accuracy</li>
+              <li>Comfortable translating messy operations into stable systems</li>
+              <li>Hands-on with both technical implementation and business context</li>
+              <li>Built for execution, not just analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap section-card reveal">
+        <h3>Professional Experience</h3>
+        <p class="sub">A mix of operations ownership, automation, analytics, and real-world execution.</p>
+        <div class="timeline">
+          <article class="experience-item">
+            <div class="item-head">
+              <div>
+                <h4>ERP Systems & Business Intelligence Manager</h4>
+                <div class="muted company">Prem Tradex Pvt. Ltd. — Dimensions Furniture</div>
+              </div>
+              <div class="muted">Feb 2026 – Present</div>
+            </div>
+            <div class="muted">Technology & Software Operations • Indore, Madhya Pradesh • On-site</div>
+            <ul class="clean">
+              <li>Serve as the sole internal ERP owner across seven Odoo SaaS modules for a furniture retail operation managing 2,500 products and about 500 variants across four physical locations.</li>
+              <li>Write Odoo server actions and scheduled actions directly, implementing technical-level workflows beyond the standard UI automation builder.</li>
+              <li>Built and deployed a 952-line Python application integrating Odoo XML-RPC, HTML reporting, embedded product images, category splits, and SMTP alerts for senior leadership each morning.</li>
+              <li>Built a live stock intelligence dashboard using Alpine.js and Tailwind CSS, integrated with GitHub Actions CI/CD, and used by 15 staff daily as the primary inventory reference.</li>
+              <li>Automated quotation sync from Odoo to Tally, engineered a FastAPI file-conversion service, and built custom templates and barcode labels across operations.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="item-head">
+              <div>
+                <h4>Operations Analysis Manager</h4>
+                <div class="muted company">Zifto</div>
+              </div>
+              <div class="muted">Jan 2025 – Jan 2026</div>
+            </div>
+            <div class="muted">Operations Analytics • Indore, Madhya Pradesh • On-site</div>
+            <ul class="clean">
+              <li>Designed and deployed a 10-step closed-loop revenue automation pipeline replacing roughly 4 hours of daily manual effort.</li>
+              <li>Built and maintained 12 automation workflows across Airtable, Zoho, Make, and Interact.</li>
+              <li>Designed 3 Power BI dashboards for Sales, Purchase, and Operations, tracking 10 KPIs across business units.</li>
+              <li>Structured operational, CRM, and billing data using SQL, Python, and Airtable for reliable reporting and decision-making.</li>
+            </ul>
+          </article>
+
+          <article class="experience-item">
+            <div class="item-head">
+              <div>
+                <h4>Data Analyst Intern</h4>
+                <div class="muted company">IDEMIA</div>
+              </div>
+              <div class="muted">2024</div>
+            </div>
+            <div class="muted">Manufacturing Analytics • Noida, Uttar Pradesh</div>
+            <ul class="clean">
+              <li>Tracked machine performance data across 10 production machines and translated raw logs into operational insights.</li>
+              <li>Performed validation, cleaning, and quality checks across manufacturing datasets using SQL, Excel, and Python.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap section-card reveal">
+        <h3>Key Projects</h3>
+        <p class="sub">Projects chosen to show range, depth, and practical business impact.</p>
+        <div class="grid-2">
+          <article class="project-item">
+            <div class="item-head">
+              <div>
+                <h4>Low-Stock Intelligence System</h4>
+                <div class="muted">Python • Odoo XML-RPC • SMTP</div>
+              </div>
+              <div class="muted">Production</div>
+            </div>
+            <p class="muted">952-line application that pulls live inventory from Odoo, generates formatted HTML alerts with embedded images, and emails daily intelligence to leadership.</p>
+          </article>
+
+          <article class="project-item">
+            <div class="item-head">
+              <div>
+                <h4>Live Stock Intelligence Dashboard</h4>
+                <div class="muted">Alpine.js • Tailwind CSS • GitHub Actions</div>
+              </div>
+              <div class="muted
